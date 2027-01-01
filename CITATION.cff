@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code or the collection, please cite the paper."
+title: "Code for \"Ten thousand trained neural networks, each with a short program and a proof of how well it fits\""
+authors:
+  - family-names: Tomar
+    given-names: Tejasvi Singh
+    orcid: "https://orcid.org/0000-0003-4668-3639"
+doi: 10.5281/zenodo.25858387
+repository-code: "https://github.com/tejasvi/proven-networks"
+license: Apache-2.0
+preferred-citation:
+  type: article
+  title: "Ten thousand trained neural networks, each with a short program and a proof of how well it fits"
+  authors:
+    - family-names: Tomar
+      given-names: Tejasvi Singh
+      orcid: "https://orcid.org/0000-0003-4668-3639"
+  doi: 10.5281/zenodo.25858389
+  year: 2027
